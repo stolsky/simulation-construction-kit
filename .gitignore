@@ -1,0 +1,25 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# NPM/Node
+node_modules
+package-lock.json
+.npmignore
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+
+# Build folder
+dist
+
+# types and jsx files
+lib/**/*.js
+lib/**/*.jsx
+lib/**/*.d.ts
+
+# development files
+index.html
+src
